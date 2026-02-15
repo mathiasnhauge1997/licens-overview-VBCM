@@ -1,0 +1,26 @@
+# Environment variables
+.env
+
+# Database files
+database/*.db
+database/*.db-journal
+database/*.db-shm
+database/*.db-wal
+
+# CSV data files
+csv/**/*.csv
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# PowerShell
+*.ps1~.tmp
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
